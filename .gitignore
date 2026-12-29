@@ -3,3 +3,4 @@ ios/HeadacheDiary/**/xcuserdata/
 ios/HeadacheDiary/**/DerivedData/
 ios/HeadacheDiary/**/*.xcuserstate
 ios/HeadacheDiary/**/*.xcscmblueprint
+.DS_Store
